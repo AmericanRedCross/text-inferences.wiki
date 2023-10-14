@@ -9,7 +9,7 @@
 
 * File-type processing
 1. Open and manipulation of doc types (pdf, word, excel, csv)
-2. doc type and page classification (title page, table of contents page, appendix page, etc: good source of inspiration: https://towardsdatascience.com/multi-page-document-classification-using-machine-learning-and-nlp-ba6151405c03 )
+2. [doc and sub-doc type classification](https://github.com/AmericanRedCross/text-inferences/wiki/Document-Structure-Classification)(title page, table of contents page, appendix page, etc. )
 3. consistent structure and pre-processing
 
 
