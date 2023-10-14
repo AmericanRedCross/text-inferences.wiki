@@ -3,9 +3,9 @@ Documents contain valuable information, but come in a variety of basic structure
 
 Similarly, Excel and other matrix-like formatted documents can express different structures. Merged columns and rows, useful for humans to quickly orient themselves to them, can cause havoc for programs if they aren't designed to account for them.
 
-and so on...
+and so on...good source of inspiration: https://towardsdatascience.com/multi-page-document-classification-using-machine-learning-and-nlp-ba6151405c03
 
-We'll tackle two levels of classification:
+We'll tackle three levels of classification:
 
 Level 1: Document Classification (Is this a Report or Other)
 Level 2: Page Classification (Is this a cover page, section separator, table of contents, etc)
